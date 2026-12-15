@@ -1,55 +1,112 @@
-# Mintlify Starter Kit
+# Pokémon Platinum — Guia & Detonado
 
-Use the starter kit to get your docs deployed and ready to customize.
+Documentação interativa construída com [Mintlify](https://mintlify.com) para servir como um guia completo de **Pokémon Platinum (Nintendo DS)** em PT-BR.
 
-Click the green **Use this template** button at the top of this repo to copy the Mintlify starter kit. The starter kit contains examples with
+O projeto traz um detonado de campanha capítulo a capítulo, páginas de chefes/Liga Pokémon, pós-jogo, lendários e referências rápidas (TMs/HMs, evoluções e itens).
 
-- Guide pages
-- Navigation
-- Customizations
-- API reference pages
-- Use of popular components
+## Visão geral
 
-**[Follow the full quickstart guide](https://starter.mintlify.com/quickstart)**
+- **Idioma:** Português (PT-BR)
+- **Plataforma:** Mintlify (`docs.json` v2, tema `mint`)
+- **Foco:** consulta rápida durante a jogatina + leitura guiada por progresso
+- **Visual:** flat design com paleta pastel e navegação por marcos
 
-## AI-assisted writing
+## Estrutura do conteúdo
 
-Set up your AI coding tool to work with Mintlify:
+A navegação está organizada em grupos no `docs.json`:
+
+- **Comece aqui**
+  - `index.mdx` — visão geral, rastreador da campanha e atalhos
+  - `mecanicas-e-iniciais.mdx` — iniciais, equipe e utilitários
+- **Campanha principal** (`campanha/`)
+  - Capítulos 1–8, do início em *Twinleaf Town* até a *Pokémon League*
+- **Chefes e Liga Pokémon** (`chefes/`)
+  - Líderes de ginásio, Team Galactic e Elite Four/Cynthia
+- **Pós-jogo** (`pos-jogo/`)
+  - Battle Frontier, Stark Mountain e Pokémon lendários
+- **Referência rápida** (`referencia/`)
+  - TMs/HMs, evoluções especiais e itens-chave/dicas
+
+## UX e navegação
+
+O projeto foi ajustado para funcionar bem como site publicado (estático):
+
+- **Rastreador de progresso na home:** tabela com marcos e links para o capítulo certo.
+- **Barra de progresso por capítulo:** indica em que ponto da campanha o leitor está.
+- **Checkpoint ao final de cada capítulo:** resume o marco concluído e aponta o próximo passo.
+- **Tabelas e blocos padronizados:** melhor alinhamento, leitura e consistência visual.
+- **Imagens/sprites:** uso de sprites/artwork públicos da PokéAPI para reforço visual.
+
+> Observação: checkboxes de Markdown não são interativos após a publicação no Mintlify. Por isso, o progresso foi implementado como rastreador visual/navegacional.
+
+## Convenções de conteúdo
+
+- Texto explicativo em **PT-BR**.
+- Nomes oficiais mantidos em **inglês** para:
+  - golpes (ex.: *Earthquake*, *Ice Beam*)
+  - itens/TMs/HMs (ex.: *Super Repel*, *TM26 Earthquake*)
+  - habilidades e naturezas (ex.: *Intimidate*, *Adamant*)
+  - locais/regiões (ex.: *Twinleaf Town*, *Distortion World*)
+- Páginas em `.mdx` com componentes Mintlify (`Card`, `Columns`, `Steps`, `Tabs`, `Accordion`, `Note`, `Warning`, `Check`).
+
+## Desenvolvimento local
+
+### Pré-requisito
+
+- Node.js/npm
+- Mintlify CLI (global ou via `npx`)
+
+Instalação global (opcional):
 
 ```bash
-npx skills add https://mintlify.com/docs
-```
-
-This command installs Mintlify's documentation skill for your configured AI tools like Claude Code, Cursor, Windsurf, and others. The skill includes component reference, writing standards, and workflow guidance.
-
-See the guides for [Claude Code](https://www.mintlify.com/docs/guides/claude-code), [Codex](https://www.mintlify.com/docs/guides/codex), [Cursor](https://www.mintlify.com/docs/guides/cursor), and [Devin Desktop](https://www.mintlify.com/docs/guides/devin-desktop) for tool-specific setup.
-
-## Development
-
-Install the [Mintlify CLI](https://www.npmjs.com/package/mint) to preview your documentation changes locally. To install, use the following command:
-
-```
 npm i -g mint
 ```
 
-Run the following command at the root of your documentation, where your `docs.json` is located:
+### Rodar o preview
 
-```
+Na raiz do projeto (onde está o `docs.json`):
+
+```bash
 mint dev
 ```
 
-View your local preview at `http://localhost:3000`.
+Ou sem instalação global:
 
-## Publishing changes
+```bash
+npx mint@latest dev
+```
 
-Install our GitHub app from your [dashboard](https://dashboard.mintlify.com/settings/organization/github-app) to propagate changes from your repo to your deployment. Changes are deployed to production automatically after pushing to the default branch.
+Preview local padrão: `http://localhost:3000` (ou a porta exibida no terminal).
 
-## Need help?
+## Validação
 
-### Troubleshooting
+Antes de publicar/abrir PR, valide conteúdo e links:
 
-- If your dev environment isn't running: Run `mint update` to ensure you have the most recent version of the CLI.
-- If a page loads as a 404: Make sure you are running in a folder with a valid `docs.json`.
+```bash
+npx mint@latest validate
+npx mint@latest broken-links
+```
 
-### Resources
-- [Mintlify documentation](https://mintlify.com/docs)
+## Estrutura do repositório
+
+```text
+.
+├── docs.json
+├── index.mdx
+├── mecanicas-e-iniciais.mdx
+├── campanha/
+├── chefes/
+├── pos-jogo/
+├── referencia/
+├── logo/
+└── favicon.svg
+```
+
+## Publicação
+
+Com o repositório conectado ao dashboard da Mintlify, alterações enviadas para a branch configurada são publicadas automaticamente.
+
+## Aviso
+
+Projeto de fã, sem afiliação com Nintendo, Game Freak ou The Pokémon Company.  
+Pokémon e nomes relacionados são marcas de seus respectivos proprietários.
