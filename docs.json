@@ -4,28 +4,28 @@
   "version": 2,
   "name": "Pokémon Platinum — Guia & Detonado",
   "colors": {
-    "primary": "#DC2626",
-    "light": "#F59E0B",
-    "dark": "#B91C1C"
+    "primary": "#D97B7B",
+    "light": "#EBCB8B",
+    "dark": "#B86B6B"
   },
   "background": {
     "color": {
-      "dark": "#0B0D12",
-      "light": "#F8FAFC"
+      "dark": "#1A1D24",
+      "light": "#FAF8F5"
     }
   },
   "favicon": "/favicon.svg",
   "navigation": {
     "pages": [
       {
-        "group": "Introdução & Preparação",
+        "group": "Comece aqui",
         "pages": [
           "index",
           "mecanicas-e-iniciais"
         ]
       },
       {
-        "group": "Detonado: Campanha Principal",
+        "group": "Campanha principal",
         "pages": [
           "campanha/capitulo-1-twinleaf-oreburgh",
           "campanha/capitulo-2-floaroma-eterna",
@@ -38,7 +38,7 @@
         ]
       },
       {
-        "group": "Chefes & Liga Pokémon",
+        "group": "Chefes e Liga Pokémon",
         "pages": [
           "chefes/lideres-de-ginasio",
           "chefes/equipe-galatica",
@@ -46,14 +46,14 @@
         ]
       },
       {
-        "group": "Pós-Jogo & Lendários",
+        "group": "Pós-jogo",
         "pages": [
           "pos-jogo/pos-jogo-e-battle-frontier",
           "pos-jogo/pokemon-lendarios"
         ]
       },
       {
-        "group": "Guias de Referência",
+        "group": "Referência rápida",
         "pages": [
           "referencia/tms-e-hms",
           "referencia/evolucoes-especiais",
@@ -64,14 +64,14 @@
     "global": {
       "anchors": [
         {
-          "anchor": "Bulbapedia (Platinum)",
+          "anchor": "Bulbapedia",
           "href": "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Platinum_Version",
           "icon": "book-open-cover"
         },
         {
-          "anchor": "Serebii (Platinum)",
+          "anchor": "Serebii",
           "href": "https://www.serebii.net/platinum/",
-          "icon": "newspaper"
+          "icon": "map"
         }
       ]
     }
@@ -83,13 +83,13 @@
   "navbar": {
     "links": [
       {
-        "label": "Índice do guia",
+        "label": "Visão geral",
         "href": "/"
       }
     ],
     "primary": {
       "type": "button",
-      "label": "Começar detonado",
+      "label": "Iniciar capítulo 1",
       "href": "/campanha/capitulo-1-twinleaf-oreburgh"
     }
   },
