@@ -1,108 +1,122 @@
 ---
 title: "Pokémon Platinum — Guia & Detonado"
 sidebarTitle: "Visão geral"
-description: "Guia completo em PT-BR para zerar Pokémon Platinum (Nintendo DS), com detonado passo a passo, líderes de ginásio, Liga Pokémon, pós-jogo e referências."
+description: "Guia completo em PT-BR para zerar Pokémon Platinum (Nintendo DS), com navegação clara, capítulos passo a passo e referências rápidas."
 icon: "book-open"
 ---
 
-<div style={{display:"flex",alignItems:"center",gap:"24px",flexWrap:"wrap",margin:"8px 0 20px 0"}}>
+<div style={{display:"flex",alignItems:"center",gap:"24px",flexWrap:"wrap",margin:"8px 0 24px 0",padding:"20px",background:"#F6F4F1",border:"1px solid #E7E2DA",borderRadius:"20px"}}>
   <img
     src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/487.png"
     alt="Giratina (Origin Forme)"
-    style={{width:"220px",maxWidth:"100%",height:"auto",flex:"0 0 auto"}}
+    style={{width:"200px",maxWidth:"100%",height:"auto",display:"block"}}
   />
   <div style={{flex:"1 1 280px",minWidth:"260px"}}>
-    <p><strong>Um detonado de Pokémon Platinum feito para você nunca se perder.</strong> Acompanhe a campanha em ordem, saiba exatamente onde está e use as páginas de referência quando precisar.</p>
-    <p style={{color:"#94A3B8",marginTop:"8px"}}>Idioma: PT-BR. Nomes oficiais de golpes, itens, habilidades, naturezas e locais mantidos em inglês.</p>
+    <p style={{margin:"0 0 10px 0",fontSize:"18px",lineHeight:"1.7",color:"#3E3A36",fontWeight:"600"}}>
+      Um guia de Pokémon Platinum feito para consulta rápida e leitura confortável.
+    </p>
+    <p style={{margin:"0",lineHeight:"1.8",color:"#5E5A54"}}>
+      Acompanhe a campanha em ordem, saiba o próximo marco e use as páginas de referência quando precisar.
+      O conteúdo está em PT-BR, com nomes oficiais de golpes, itens, habilidades, naturezas e locais em inglês.
+    </p>
   </div>
 </div>
 
-## Seu progresso
+## Como usar o guia
 
-Os checkboxes do Markdown não são interativos quando o site é publicado. Por isso, o progresso aqui funciona como um **rastreador visual por capítulos**: abra o capítulo em que você está e use o bloco "Checkpoint do capítulo" no final para saber o próximo passo.
-
-<Columns cols={2}>
-  <Card title="Começar do zero" icon="play" href="/mecanicas-e-iniciais">
-    Escolha o inicial, monte a equipe e prepare os utilitários.
+<Columns cols={3}>
+  <Card title="1. Prepare o time" icon="seedling" href="/mecanicas-e-iniciais">
+    Escolha o inicial e monte uma equipe equilibrada.
   </Card>
-  <Card title="Continuar campanha" icon="route" href="/campanha/capitulo-1-twinleaf-oreburgh">
-    Vá direto para o Capítulo 1 e siga em ordem até o Hall of Fame.
+  <Card title="2. Siga a campanha" icon="route" href="/campanha/capitulo-1-twinleaf-oreburgh">
+    Avance capítulo por capítulo, na ordem recomendada.
+  </Card>
+  <Card title="3. Consulte referências" icon="book" href="/referencia/tms-e-hms">
+    Abra TMs/HMs, evoluções e itens quando precisar.
   </Card>
 </Columns>
 
 ## Rastreador da campanha
 
-| Cap. | Marco | Onde você estará ao concluir | Página |
-|:---:|---|---|---|
-| 0 | Preparação | Inicial escolhido e equipe base montada | [Mecânicas & Iniciais](/mecanicas-e-iniciais) |
-| 1 | 1ª insígnia | *Coal Badge* conquistada | [Capítulo 1](/campanha/capitulo-1-twinleaf-oreburgh) |
-| 2 | 2ª insígnia | *Forest Badge* e *Bicycle* | [Capítulo 2](/campanha/capitulo-2-floaroma-eterna) |
-| 3 | 3ª insígnia | *Cobble Badge* conquistada | [Capítulo 3](/campanha/capitulo-3-hearthome-veilstone) |
-| 4 | 4ª e 5ª insígnias | *Fen Badge* e *Relic Badge* | [Capítulo 4](/campanha/capitulo-4-pastoria-celestic) |
-| 5 | 6ª insígnia | *Mine Badge* e crise dos lagos resolvida | [Capítulo 5](/campanha/capitulo-5-canalave-lagos) |
-| 6 | 7ª insígnia | *Icicle Badge* e acesso ao *Spear Pillar* | [Capítulo 6](/campanha/capitulo-6-snowpoint-spear-pillar) |
-| 7 | Clímax | *Distortion World* concluído | [Capítulo 7](/campanha/capitulo-7-distortion-world) |
-| 8 | Final | *Beacon Badge* e Hall of Fame | [Capítulo 8](/campanha/capitulo-8-sunyshore-liga) |
-| Pós | Extra | Battle Frontier e lendários | [Pós-jogo](/pos-jogo/pos-jogo-e-battle-frontier) |
+<Note>
+  Os checkboxes de Markdown não ficam interativos após a publicação. Use esta tabela como rastreador: identifique o último marco concluído e abra o próximo capítulo.
+</Note>
 
-## Roteiro rápido (8 insígnias)
-
-<div style={{overflowX:"auto"}}>
-<table>
+<div style={{overflowX:"auto",margin:"12px 0 20px 0"}}>
+<table style={{width:"100%",borderCollapse:"separate",borderSpacing:"0",fontSize:"14px"}}>
   <thead>
     <tr>
-      <th>#</th>
-      <th>Insígnia</th>
-      <th>Líder</th>
-      <th>Cidade</th>
-      <th>Tipo</th>
-      <th>Ir para</th>
+      <th style={{textAlign:"left",padding:"12px 10px",borderBottom:"1px solid #DDD7CF",color:"#5E5A54",whiteSpace:"nowrap"}}>Etapa</th>
+      <th style={{textAlign:"left",padding:"12px 10px",borderBottom:"1px solid #DDD7CF",color:"#5E5A54"}}>Marco</th>
+      <th style={{textAlign:"left",padding:"12px 10px",borderBottom:"1px solid #DDD7CF",color:"#5E5A54"}}>Ao concluir você terá</th>
+      <th style={{textAlign:"left",padding:"12px 10px",borderBottom:"1px solid #DDD7CF",color:"#5E5A54",whiteSpace:"nowrap"}}>Abrir</th>
     </tr>
   </thead>
   <tbody>
-    <tr><td>1</td><td><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/coal-badge.png" alt="Coal Badge" width="24" height="24" style={{verticalAlign:"middle"}} /> Coal Badge</td><td>Roark</td><td>Oreburgh City</td><td>Rock</td><td><a href="/campanha/capitulo-1-twinleaf-oreburgh">Cap. 1</a></td></tr>
-    <tr><td>2</td><td><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/forest-badge.png" alt="Forest Badge" width="24" height="24" style={{verticalAlign:"middle"}} /> Forest Badge</td><td>Gardenia</td><td>Eterna City</td><td>Grass</td><td><a href="/campanha/capitulo-2-floaroma-eterna">Cap. 2</a></td></tr>
-    <tr><td>3</td><td><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/cobble-badge.png" alt="Cobble Badge" width="24" height="24" style={{verticalAlign:"middle"}} /> Cobble Badge</td><td>Fantina</td><td>Hearthome City</td><td>Ghost</td><td><a href="/campanha/capitulo-3-hearthome-veilstone">Cap. 3</a></td></tr>
-    <tr><td>4</td><td><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/fen-badge.png" alt="Fen Badge" width="24" height="24" style={{verticalAlign:"middle"}} /> Fen Badge</td><td>Crasher Wake</td><td>Pastoria City</td><td>Water</td><td><a href="/campanha/capitulo-4-pastoria-celestic">Cap. 4</a></td></tr>
-    <tr><td>5</td><td><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/relic-badge.png" alt="Relic Badge" width="24" height="24" style={{verticalAlign:"middle"}} /> Relic Badge</td><td>Maylene</td><td>Hearthome City</td><td>Fighting</td><td><a href="/campanha/capitulo-4-pastoria-celestic">Cap. 4</a></td></tr>
-    <tr><td>6</td><td><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/mine-badge.png" alt="Mine Badge" width="24" height="24" style={{verticalAlign:"middle"}} /> Mine Badge</td><td>Byron</td><td>Canalave City</td><td>Steel</td><td><a href="/campanha/capitulo-5-canalave-lagos">Cap. 5</a></td></tr>
-    <tr><td>7</td><td><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/icicle-badge.png" alt="Icicle Badge" width="24" height="24" style={{verticalAlign:"middle"}} /> Icicle Badge</td><td>Candice</td><td>Snowpoint City</td><td>Ice</td><td><a href="/campanha/capitulo-6-snowpoint-spear-pillar">Cap. 6</a></td></tr>
-    <tr><td>8</td><td><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/beacon-badge.png" alt="Beacon Badge" width="24" height="24" style={{verticalAlign:"middle"}} /> Beacon Badge</td><td>Volkner</td><td>Sunyshore City</td><td>Electric</td><td><a href="/campanha/capitulo-8-sunyshore-liga">Cap. 8</a></td></tr>
+    <tr><td style={{padding:"12px 10px",borderBottom:"1px solid #ECE7E0"}}>Preparação</td><td style={{padding:"12px 10px",borderBottom:"1px solid #ECE7E0"}}>Início da jornada</td><td style={{padding:"12px 10px",borderBottom:"1px solid #ECE7E0"}}>Inicial escolhido e equipe base</td><td style={{padding:"12px 10px",borderBottom:"1px solid #ECE7E0"}}><a href="/mecanicas-e-iniciais">Mecânicas & Iniciais</a></td></tr>
+    <tr><td style={{padding:"12px 10px",borderBottom:"1px solid #ECE7E0"}}>Cap. 1</td><td style={{padding:"12px 10px",borderBottom:"1px solid #ECE7E0"}}>1ª insígnia</td><td style={{padding:"12px 10px",borderBottom:"1px solid #ECE7E0"}}><em>Coal Badge</em></td><td style={{padding:"12px 10px",borderBottom:"1px solid #ECE7E0"}}><a href="/campanha/capitulo-1-twinleaf-oreburgh">Abrir capítulo</a></td></tr>
+    <tr><td style={{padding:"12px 10px",borderBottom:"1px solid #ECE7E0"}}>Cap. 2</td><td style={{padding:"12px 10px",borderBottom:"1px solid #ECE7E0"}}>2ª insígnia</td><td style={{padding:"12px 10px",borderBottom:"1px solid #ECE7E0"}}><em>Forest Badge</em> e <em>Bicycle</em></td><td style={{padding:"12px 10px",borderBottom:"1px solid #ECE7E0"}}><a href="/campanha/capitulo-2-floaroma-eterna">Abrir capítulo</a></td></tr>
+    <tr><td style={{padding:"12px 10px",borderBottom:"1px solid #ECE7E0"}}>Cap. 3</td><td style={{padding:"12px 10px",borderBottom:"1px solid #ECE7E0"}}>3ª insígnia</td><td style={{padding:"12px 10px",borderBottom:"1px solid #ECE7E0"}}><em>Cobble Badge</em></td><td style={{padding:"12px 10px",borderBottom:"1px solid #ECE7E0"}}><a href="/campanha/capitulo-3-hearthome-veilstone">Abrir capítulo</a></td></tr>
+    <tr><td style={{padding:"12px 10px",borderBottom:"1px solid #ECE7E0"}}>Cap. 4</td><td style={{padding:"12px 10px",borderBottom:"1px solid #ECE7E0"}}>4ª e 5ª insígnias</td><td style={{padding:"12px 10px",borderBottom:"1px solid #ECE7E0"}}><em>Fen Badge</em> e <em>Relic Badge</em></td><td style={{padding:"12px 10px",borderBottom:"1px solid #ECE7E0"}}><a href="/campanha/capitulo-4-pastoria-celestic">Abrir capítulo</a></td></tr>
+    <tr><td style={{padding:"12px 10px",borderBottom:"1px solid #ECE7E0"}}>Cap. 5</td><td style={{padding:"12px 10px",borderBottom:"1px solid #ECE7E0"}}>6ª insígnia</td><td style={{padding:"12px 10px",borderBottom:"1px solid #ECE7E0"}}><em>Mine Badge</em> e lagos resolvidos</td><td style={{padding:"12px 10px",borderBottom:"1px solid #ECE7E0"}}><a href="/campanha/capitulo-5-canalave-lagos">Abrir capítulo</a></td></tr>
+    <tr><td style={{padding:"12px 10px",borderBottom:"1px solid #ECE7E0"}}>Cap. 6</td><td style={{padding:"12px 10px",borderBottom:"1px solid #ECE7E0"}}>7ª insígnia</td><td style={{padding:"12px 10px",borderBottom:"1px solid #ECE7E0"}}><em>Icicle Badge</em> e <em>Spear Pillar</em></td><td style={{padding:"12px 10px",borderBottom:"1px solid #ECE7E0"}}><a href="/campanha/capitulo-6-snowpoint-spear-pillar">Abrir capítulo</a></td></tr>
+    <tr><td style={{padding:"12px 10px",borderBottom:"1px solid #ECE7E0"}}>Cap. 7</td><td style={{padding:"12px 10px",borderBottom:"1px solid #ECE7E0"}}>Clímax</td><td style={{padding:"12px 10px",borderBottom:"1px solid #ECE7E0"}}><em>Distortion World</em> concluído</td><td style={{padding:"12px 10px",borderBottom:"1px solid #ECE7E0"}}><a href="/campanha/capitulo-7-distortion-world">Abrir capítulo</a></td></tr>
+    <tr><td style={{padding:"12px 10px",borderBottom:"1px solid #ECE7E0"}}>Cap. 8</td><td style={{padding:"12px 10px",borderBottom:"1px solid #ECE7E0"}}>Final</td><td style={{padding:"12px 10px",borderBottom:"1px solid #ECE7E0"}}><em>Beacon Badge</em> e Hall of Fame</td><td style={{padding:"12px 10px",borderBottom:"1px solid #ECE7E0"}}><a href="/campanha/capitulo-8-sunyshore-liga">Abrir capítulo</a></td></tr>
+    <tr><td style={{padding:"12px 10px"}}>Pós-jogo</td><td style={{padding:"12px 10px"}}>Extra</td><td style={{padding:"12px 10px"}}>Battle Frontier e lendários</td><td style={{padding:"12px 10px"}}><a href="/pos-jogo/pos-jogo-e-battle-frontier">Abrir pós-jogo</a></td></tr>
   </tbody>
 </table>
 </div>
 
-## Atalhos úteis
+## Insígnias de Sinnoh
+
+<div style={{overflowX:"auto",margin:"12px 0 20px 0"}}>
+<table style={{width:"100%",borderCollapse:"separate",borderSpacing:"0",fontSize:"14px"}}>
+  <thead>
+    <tr>
+      <th style={{textAlign:"center",padding:"12px 10px",borderBottom:"1px solid #DDD7CF",color:"#5E5A54",width:"56px"}}>#</th>
+      <th style={{textAlign:"left",padding:"12px 10px",borderBottom:"1px solid #DDD7CF",color:"#5E5A54"}}>Insígnia</th>
+      <th style={{textAlign:"left",padding:"12px 10px",borderBottom:"1px solid #DDD7CF",color:"#5E5A54"}}>Líder</th>
+      <th style={{textAlign:"left",padding:"12px 10px",borderBottom:"1px solid #DDD7CF",color:"#5E5A54"}}>Cidade</th>
+      <th style={{textAlign:"left",padding:"12px 10px",borderBottom:"1px solid #DDD7CF",color:"#5E5A54"}}>Tipo</th>
+      <th style={{textAlign:"left",padding:"12px 10px",borderBottom:"1px solid #DDD7CF",color:"#5E5A54"}}>Capítulo</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td style={{padding:"10px",borderBottom:"1px solid #ECE7E0",textAlign:"center"}}>1</td><td style={{padding:"10px",borderBottom:"1px solid #ECE7E0"}}><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/coal-badge.png" alt="Coal Badge" width="28" height="28" style={{verticalAlign:"middle",marginRight:"8px"}} />Coal Badge</td><td style={{padding:"10px",borderBottom:"1px solid #ECE7E0"}}>Roark</td><td style={{padding:"10px",borderBottom:"1px solid #ECE7E0"}}>Oreburgh City</td><td style={{padding:"10px",borderBottom:"1px solid #ECE7E0"}}>Rock</td><td style={{padding:"10px",borderBottom:"1px solid #ECE7E0"}}><a href="/campanha/capitulo-1-twinleaf-oreburgh">Cap. 1</a></td></tr>
+    <tr><td style={{padding:"10px",borderBottom:"1px solid #ECE7E0",textAlign:"center"}}>2</td><td style={{padding:"10px",borderBottom:"1px solid #ECE7E0"}}><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/forest-badge.png" alt="Forest Badge" width="28" height="28" style={{verticalAlign:"middle",marginRight:"8px"}} />Forest Badge</td><td style={{padding:"10px",borderBottom:"1px solid #ECE7E0"}}>Gardenia</td><td style={{padding:"10px",borderBottom:"1px solid #ECE7E0"}}>Eterna City</td><td style={{padding:"10px",borderBottom:"1px solid #ECE7E0"}}>Grass</td><td style={{padding:"10px",borderBottom:"1px solid #ECE7E0"}}><a href="/campanha/capitulo-2-floaroma-eterna">Cap. 2</a></td></tr>
+    <tr><td style={{padding:"10px",borderBottom:"1px solid #ECE7E0",textAlign:"center"}}>3</td><td style={{padding:"10px",borderBottom:"1px solid #ECE7E0"}}><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/cobble-badge.png" alt="Cobble Badge" width="28" height="28" style={{verticalAlign:"middle",marginRight:"8px"}} />Cobble Badge</td><td style={{padding:"10px",borderBottom:"1px solid #ECE7E0"}}>Fantina</td><td style={{padding:"10px",borderBottom:"1px solid #ECE7E0"}}>Hearthome City</td><td style={{padding:"10px",borderBottom:"1px solid #ECE7E0"}}>Ghost</td><td style={{padding:"10px",borderBottom:"1px solid #ECE7E0"}}><a href="/campanha/capitulo-3-hearthome-veilstone">Cap. 3</a></td></tr>
+    <tr><td style={{padding:"10px",borderBottom:"1px solid #ECE7E0",textAlign:"center"}}>4</td><td style={{padding:"10px",borderBottom:"1px solid #ECE7E0"}}><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/fen-badge.png" alt="Fen Badge" width="28" height="28" style={{verticalAlign:"middle",marginRight:"8px"}} />Fen Badge</td><td style={{padding:"10px",borderBottom:"1px solid #ECE7E0"}}>Crasher Wake</td><td style={{padding:"10px",borderBottom:"1px solid #ECE7E0"}}>Pastoria City</td><td style={{padding:"10px",borderBottom:"1px solid #ECE7E0"}}>Water</td><td style={{padding:"10px",borderBottom:"1px solid #ECE7E0"}}><a href="/campanha/capitulo-4-pastoria-celestic">Cap. 4</a></td></tr>
+    <tr><td style={{padding:"10px",borderBottom:"1px solid #ECE7E0",textAlign:"center"}}>5</td><td style={{padding:"10px",borderBottom:"1px solid #ECE7E0"}}><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/relic-badge.png" alt="Relic Badge" width="28" height="28" style={{verticalAlign:"middle",marginRight:"8px"}} />Relic Badge</td><td style={{padding:"10px",borderBottom:"1px solid #ECE7E0"}}>Maylene</td><td style={{padding:"10px",borderBottom:"1px solid #ECE7E0"}}>Hearthome City</td><td style={{padding:"10px",borderBottom:"1px solid #ECE7E0"}}>Fighting</td><td style={{padding:"10px",borderBottom:"1px solid #ECE7E0"}}><a href="/campanha/capitulo-4-pastoria-celestic">Cap. 4</a></td></tr>
+    <tr><td style={{padding:"10px",borderBottom:"1px solid #ECE7E0",textAlign:"center"}}>6</td><td style={{padding:"10px",borderBottom:"1px solid #ECE7E0"}}><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/mine-badge.png" alt="Mine Badge" width="28" height="28" style={{verticalAlign:"middle",marginRight:"8px"}} />Mine Badge</td><td style={{padding:"10px",borderBottom:"1px solid #ECE7E0"}}>Byron</td><td style={{padding:"10px",borderBottom:"1px solid #ECE7E0"}}>Canalave City</td><td style={{padding:"10px",borderBottom:"1px solid #ECE7E0"}}>Steel</td><td style={{padding:"10px",borderBottom:"1px solid #ECE7E0"}}><a href="/campanha/capitulo-5-canalave-lagos">Cap. 5</a></td></tr>
+    <tr><td style={{padding:"10px",borderBottom:"1px solid #ECE7E0",textAlign:"center"}}>7</td><td style={{padding:"10px",borderBottom:"1px solid #ECE7E0"}}><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/icicle-badge.png" alt="Icicle Badge" width="28" height="28" style={{verticalAlign:"middle",marginRight:"8px"}} />Icicle Badge</td><td style={{padding:"10px",borderBottom:"1px solid #ECE7E0"}}>Candice</td><td style={{padding:"10px",borderBottom:"1px solid #ECE7E0"}}>Snowpoint City</td><td style={{padding:"10px",borderBottom:"1px solid #ECE7E0"}}>Ice</td><td style={{padding:"10px",borderBottom:"1px solid #ECE7E0"}}><a href="/campanha/capitulo-6-snowpoint-spear-pillar">Cap. 6</a></td></tr>
+    <tr><td style={{padding:"10px",textAlign:"center"}}>8</td><td style={{padding:"10px"}}><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/beacon-badge.png" alt="Beacon Badge" width="28" height="28" style={{verticalAlign:"middle",marginRight:"8px"}} />Beacon Badge</td><td style={{padding:"10px"}}>Volkner</td><td style={{padding:"10px"}}>Sunyshore City</td><td style={{padding:"10px"}}>Electric</td><td style={{padding:"10px"}}><a href="/campanha/capitulo-8-sunyshore-liga">Cap. 8</a></td></tr>
+  </tbody>
+</table>
+</div>
+
+## Referência rápida
 
 <Columns cols={3}>
   <Card title="Líderes de Ginásio" icon="dumbbell" href="/chefes/lideres-de-ginasio">
     Times, níveis e counters.
   </Card>
   <Card title="Elite Four & Cynthia" icon="crown" href="/chefes/elite-four-e-cynthia">
-    Plano de batalha final.
+    Plano para a Liga Pokémon.
   </Card>
   <Card title="TMs & HMs" icon="compact-disc" href="/referencia/tms-e-hms">
-    Onde pegar cada TM/HM.
+    Localização e uso.
   </Card>
   <Card title="Evoluções especiais" icon="dna" href="/referencia/evolucoes-especiais">
-    Pedras, amizade, trocas e locais.
+    Pedras, amizade, troca e locais.
   </Card>
   <Card title="Itens-chave" icon="sack-dollar" href="/referencia/itens-chave-e-dicas">
-    Exp. Share, Vs. Seeker e utilitários.
+    Itens úteis e onde pegar.
   </Card>
   <Card title="Lendários" icon="gem" href="/pos-jogo/pokemon-lendarios">
-    Onde e como capturar.
+    Requisitos e dicas de captura.
   </Card>
 </Columns>
 
-## O que torna Platinum diferente de Diamond & Pearl
-
-- **História expandida:** a Team Galactic ganha mais destaque e o clímax acontece no *Distortion World*.
-- **Pokédex Regional ampliada:** 210 Pokémon na Sinnoh Dex, com mais opções de time desde cedo.
-- **Giratina Origin Forme:** forma exclusiva ligada à *Griseous Orb* e ao golpe *Shadow Force*.
-- **Mudanças de ritmo:** ordem de ginásios ajustada (Fantina é a 3ª) e melhorias de qualidade de vida.
-- **Pós-jogo reforçado:** *Battle Frontier*, *Stark Mountain* e mais atividades após o Hall of Fame.
-
 <Warning>
-  Este é um guia de fã para estudo/consulta. Pokémon e nomes relacionados são marcas da Nintendo/Game Freak/The Pokémon Company.
+  Guia de fã para consulta. Pokémon e nomes relacionados são marcas da Nintendo/Game Freak/The Pokémon Company.
 </Warning>
