@@ -2,33 +2,75 @@
   "$schema": "https://mintlify.com/docs.json",
   "theme": "mint",
   "version": 2,
-  "name": "Mintlify Starter Kit",
+  "name": "Pokémon Platinum — Guia & Detonado",
   "colors": {
-    "primary": "#16A34A",
-    "light": "#07C983",
-    "dark": "#15803D"
+    "primary": "#DC2626",
+    "light": "#F59E0B",
+    "dark": "#B91C1C"
+  },
+  "background": {
+    "color": {
+      "dark": "#0B0D12",
+      "light": "#F8FAFC"
+    }
   },
   "favicon": "/favicon.svg",
   "navigation": {
     "pages": [
       {
-        "group": "Getting Started",
+        "group": "Introdução & Preparação",
         "pages": [
           "index",
-          "quickstart"
+          "mecanicas-e-iniciais"
+        ]
+      },
+      {
+        "group": "Detonado: Campanha Principal",
+        "pages": [
+          "campanha/capitulo-1-twinleaf-oreburgh",
+          "campanha/capitulo-2-floaroma-eterna",
+          "campanha/capitulo-3-hearthome-veilstone",
+          "campanha/capitulo-4-pastoria-celestic",
+          "campanha/capitulo-5-canalave-lagos",
+          "campanha/capitulo-6-snowpoint-spear-pillar",
+          "campanha/capitulo-7-distortion-world",
+          "campanha/capitulo-8-sunyshore-liga"
+        ]
+      },
+      {
+        "group": "Chefes & Liga Pokémon",
+        "pages": [
+          "chefes/lideres-de-ginasio",
+          "chefes/equipe-galatica",
+          "chefes/elite-four-e-cynthia"
+        ]
+      },
+      {
+        "group": "Pós-Jogo & Lendários",
+        "pages": [
+          "pos-jogo/pos-jogo-e-battle-frontier",
+          "pos-jogo/pokemon-lendarios"
+        ]
+      },
+      {
+        "group": "Guias de Referência",
+        "pages": [
+          "referencia/tms-e-hms",
+          "referencia/evolucoes-especiais",
+          "referencia/itens-chave-e-dicas"
         ]
       }
     ],
     "global": {
       "anchors": [
         {
-          "anchor": "Documentation",
-          "href": "https://mintlify.com/docs",
+          "anchor": "Bulbapedia (Platinum)",
+          "href": "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Platinum_Version",
           "icon": "book-open-cover"
         },
         {
-          "anchor": "Blog",
-          "href": "https://mintlify.com/blog",
+          "anchor": "Serebii (Platinum)",
+          "href": "https://www.serebii.net/platinum/",
           "icon": "newspaper"
         }
       ]
@@ -41,33 +83,19 @@
   "navbar": {
     "links": [
       {
-        "label": "Support",
-        "href": "mailto:support@mintlify.com"
+        "label": "Índice do guia",
+        "href": "/"
       }
     ],
     "primary": {
       "type": "button",
-      "label": "Dashboard",
-      "href": "https://app.mintlify.com"
+      "label": "Começar detonado",
+      "href": "/campanha/capitulo-1-twinleaf-oreburgh"
     }
-  },
-  "contextual": {
-    "options": [
-      "copy",
-      "view",
-      "chatgpt",
-      "claude",
-      "perplexity",
-      "mcp",
-      "cursor",
-      "vscode"
-    ]
   },
   "footer": {
     "socials": {
-      "x": "https://x.com/mintlify",
-      "github": "https://github.com/mintlify",
-      "linkedin": "https://linkedin.com/company/mintlify"
+      "github": "https://github.com/mintlify"
     }
   }
 }
