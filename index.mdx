@@ -5,80 +5,104 @@ description: "Guia completo em PT-BR para zerar Pokémon Platinum (Nintendo DS),
 icon: "book-open"
 ---
 
-<img
-  src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/487.png"
-  alt="Giratina (Origin Forme)"
-  style={{width: "220px", margin: "0 auto", display: "block"}}
-/>
+<div style={{display:"flex",alignItems:"center",gap:"24px",flexWrap:"wrap",margin:"8px 0 20px 0"}}>
+  <img
+    src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/487.png"
+    alt="Giratina (Origin Forme)"
+    style={{width:"220px",maxWidth:"100%",height:"auto",flex:"0 0 auto"}}
+  />
+  <div style={{flex:"1 1 280px",minWidth:"260px"}}>
+    <p><strong>Um detonado de Pokémon Platinum feito para você nunca se perder.</strong> Acompanhe a campanha em ordem, saiba exatamente onde está e use as páginas de referência quando precisar.</p>
+    <p style={{color:"#94A3B8",marginTop:"8px"}}>Idioma: PT-BR. Nomes oficiais de golpes, itens, habilidades, naturezas e locais mantidos em inglês.</p>
+  </div>
+</div>
 
-Bem-vindo ao **guia definitivo de Pokémon Platinum** para Nintendo DS. Aqui você encontra um detonado completo da campanha em Sinnoh, estratégias para todos os chefes, dicas de captura de lendários e tabelas de referência — tudo em português, com nomes oficiais de golpes, itens, habilidades e locais mantidos em inglês.
+## Seu progresso
 
-<Note>
-  **Como usar este guia de forma iterativa:** siga os capítulos em ordem e marque seu avanço no [rastreador de progresso](#rastreador-de-progresso) abaixo. Cada capítulo termina com o próximo passo recomendado.
-</Note>
-
-## Rastreador de progresso
-
-Use esta tabela como seu "save mental". Marque onde você está e continue pelo próximo capítulo.
-
-| Status | Etapa | Marco principal | Link |
-|:---:|---|---|---|
-| ⬜ | Preparação | Escolher inicial e montar equipe | [Mecânicas & Iniciais](/mecanicas-e-iniciais) |
-| ⬜ | Capítulo 1 | 1ª insígnia (*Coal Badge*) | [Twinleaf → Oreburgh](/campanha/capitulo-1-twinleaf-oreburgh) |
-| ⬜ | Capítulo 2 | 2ª insígnia (*Forest Badge*) | [Floaroma → Eterna](/campanha/capitulo-2-floaroma-eterna) |
-| ⬜ | Capítulo 3 | 3ª insígnia (*Cobble Badge*) | [Hearthome → Veilstone](/campanha/capitulo-3-hearthome-veilstone) |
-| ⬜ | Capítulo 4 | 4ª e 5ª insígnias (*Fen* / *Relic*) | [Pastoria → Celestic](/campanha/capitulo-4-pastoria-celestic) |
-| ⬜ | Capítulo 5 | 6ª insígnia (*Mine Badge*) + lagos | [Canalave & Lagos](/campanha/capitulo-5-canalave-lagos) |
-| ⬜ | Capítulo 6 | 7ª insígnia (*Icicle Badge*) + *Spear Pillar* | [Snowpoint & Spear Pillar](/campanha/capitulo-6-snowpoint-spear-pillar) |
-| ⬜ | Capítulo 7 | *Distortion World* + Giratina | [Distortion World](/campanha/capitulo-7-distortion-world) |
-| ⬜ | Capítulo 8 | 8ª insígnia + Hall of Fame | [Sunyshore & Liga](/campanha/capitulo-8-sunyshore-liga) |
-| ⬜ | Pós-jogo | *Battle Frontier*, *Stark Mountain*, lendários | [Pós-jogo](/pos-jogo/pos-jogo-e-battle-frontier) |
-
-<Check>
-  **Dica:** ao terminar um capítulo, volte aqui e troque mentalmente o ⬜ por ✅. Se você parou no meio, o nome do capítulo já indica o próximo marco.
-</Check>
-
-## O que torna Platinum diferente de Diamond & Pearl
-
-Pokémon Platinum é a versão definitiva da quarta geração. Se você jogou *Diamond* ou *Pearl*, vai notar mudanças importantes:
-
-- **História expandida:** a trama da Team Galactic é mais longa e culmina no **Distortion World**, uma área exclusiva com puzzles de gravidade e o encontro com Giratina (Origin Forme).
-- **Pokédex Regional de Sinnoh ampliada:** 210 Pokémon (contra 151 em DP), permitindo montar equipes muito mais variadas desde o início (ex.: *Houndour*, *Flareon*, *Gallade* e linhas de evolução alternativas aparecem mais cedo).
-- **Giratina Origin Forme:** forma exclusiva ligada à *Griseous Orb*, com o golpe assinatura *Shadow Force*.
-- **Ordem de ginásios ajustada:** *Fantina* agora é a 3ª líder (em *Hearthome City*), mudando o ritmo da campanha.
-- **Battle Frontier:** substitui o *Battle Park* e traz 5 instalações de desafio no pós-jogo.
-- **Qualidade de vida:** *Vs. Seeker* recarregável, maior velocidade de batalha e Wi-Fi aprimorado para a época.
-
-## Como usar este guia
+Os checkboxes do Markdown não são interativos quando o site é publicado. Por isso, o progresso aqui funciona como um **rastreador visual por capítulos**: abra o capítulo em que você está e use o bloco "Checkpoint do capítulo" no final para saber o próximo passo.
 
 <Columns cols={2}>
-  <Card title="🧭 Detonado da campanha" icon="map" href="/campanha/capitulo-1-twinleaf-oreburgh">
-    Roteiro capítulo a capítulo, de Twinleaf Town até a Pokémon League.
+  <Card title="Começar do zero" icon="play" href="/mecanicas-e-iniciais">
+    Escolha o inicial, monte a equipe e prepare os utilitários.
   </Card>
-  <Card title="🏋️ Líderes de Ginásio" icon="dumbbell" href="/chefes/lideres-de-ginasio">
-    Times completos, fraquezas e counters recomendados para as 8 insígnias.
-  </Card>
-  <Card title="👑 Elite Four & Cynthia" icon="crown" href="/chefes/elite-four-e-cynthia">
-    Plano de batalha detalhado para a Liga Pokémon e a campeã.
-  </Card>
-  <Card title="💎 Pós-jogo & Lendários" icon="gem" href="/pos-jogo/pokemon-lendarios">
-    Onde encontrar Giratina, Dialga, Palkia, Heatran, Regigigas e mais.
+  <Card title="Continuar campanha" icon="route" href="/campanha/capitulo-1-twinleaf-oreburgh">
+    Vá direto para o Capítulo 1 e siga em ordem até o Hall of Fame.
   </Card>
 </Columns>
 
+## Rastreador da campanha
+
+| Cap. | Marco | Onde você estará ao concluir | Página |
+|:---:|---|---|---|
+| 0 | Preparação | Inicial escolhido e equipe base montada | [Mecânicas & Iniciais](/mecanicas-e-iniciais) |
+| 1 | 1ª insígnia | *Coal Badge* conquistada | [Capítulo 1](/campanha/capitulo-1-twinleaf-oreburgh) |
+| 2 | 2ª insígnia | *Forest Badge* e *Bicycle* | [Capítulo 2](/campanha/capitulo-2-floaroma-eterna) |
+| 3 | 3ª insígnia | *Cobble Badge* conquistada | [Capítulo 3](/campanha/capitulo-3-hearthome-veilstone) |
+| 4 | 4ª e 5ª insígnias | *Fen Badge* e *Relic Badge* | [Capítulo 4](/campanha/capitulo-4-pastoria-celestic) |
+| 5 | 6ª insígnia | *Mine Badge* e crise dos lagos resolvida | [Capítulo 5](/campanha/capitulo-5-canalave-lagos) |
+| 6 | 7ª insígnia | *Icicle Badge* e acesso ao *Spear Pillar* | [Capítulo 6](/campanha/capitulo-6-snowpoint-spear-pillar) |
+| 7 | Clímax | *Distortion World* concluído | [Capítulo 7](/campanha/capitulo-7-distortion-world) |
+| 8 | Final | *Beacon Badge* e Hall of Fame | [Capítulo 8](/campanha/capitulo-8-sunyshore-liga) |
+| Pós | Extra | Battle Frontier e lendários | [Pós-jogo](/pos-jogo/pos-jogo-e-battle-frontier) |
+
 ## Roteiro rápido (8 insígnias)
 
-| # | Insígnia | Líder | Cidade | Tipo | Capítulo |
-|---:|---|---|---|---|---|
-| 1 | ![Coal](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/coal-badge.png) Coal Badge | Roark | Oreburgh City | Rock | [Cap. 1](/campanha/capitulo-1-twinleaf-oreburgh) |
-| 2 | ![Forest](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/forest-badge.png) Forest Badge | Gardenia | Eterna City | Grass | [Cap. 2](/campanha/capitulo-2-floaroma-eterna) |
-| 3 | ![Cobble](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/cobble-badge.png) Cobble Badge | Fantina | Hearthome City | Ghost | [Cap. 3](/campanha/capitulo-3-hearthome-veilstone) |
-| 4 | ![Fen](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/fen-badge.png) Fen Badge | Crasher Wake | Pastoria City | Water | [Cap. 4](/campanha/capitulo-4-pastoria-celestic) |
-| 5 | ![Relic](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/relic-badge.png) Relic Badge | Maylene | Hearthome City | Fighting | [Cap. 4](/campanha/capitulo-4-pastoria-celestic) |
-| 6 | ![Mine](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/mine-badge.png) Mine Badge | Byron | Canalave City | Steel | [Cap. 5](/campanha/capitulo-5-canalave-lagos) |
-| 7 | ![Icicle](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/icicle-badge.png) Icicle Badge | Candice | Snowpoint City | Ice | [Cap. 6](/campanha/capitulo-6-snowpoint-spear-pillar) |
-| 8 | ![Beacon](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/beacon-badge.png) Beacon Badge | Volkner | Sunyshore City | Electric | [Cap. 8](/campanha/capitulo-8-sunyshore-liga) |
+<div style={{overflowX:"auto"}}>
+<table>
+  <thead>
+    <tr>
+      <th>#</th>
+      <th>Insígnia</th>
+      <th>Líder</th>
+      <th>Cidade</th>
+      <th>Tipo</th>
+      <th>Ir para</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td>1</td><td><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/coal-badge.png" alt="Coal Badge" width="24" height="24" style={{verticalAlign:"middle"}} /> Coal Badge</td><td>Roark</td><td>Oreburgh City</td><td>Rock</td><td><a href="/campanha/capitulo-1-twinleaf-oreburgh">Cap. 1</a></td></tr>
+    <tr><td>2</td><td><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/forest-badge.png" alt="Forest Badge" width="24" height="24" style={{verticalAlign:"middle"}} /> Forest Badge</td><td>Gardenia</td><td>Eterna City</td><td>Grass</td><td><a href="/campanha/capitulo-2-floaroma-eterna">Cap. 2</a></td></tr>
+    <tr><td>3</td><td><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/cobble-badge.png" alt="Cobble Badge" width="24" height="24" style={{verticalAlign:"middle"}} /> Cobble Badge</td><td>Fantina</td><td>Hearthome City</td><td>Ghost</td><td><a href="/campanha/capitulo-3-hearthome-veilstone">Cap. 3</a></td></tr>
+    <tr><td>4</td><td><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/fen-badge.png" alt="Fen Badge" width="24" height="24" style={{verticalAlign:"middle"}} /> Fen Badge</td><td>Crasher Wake</td><td>Pastoria City</td><td>Water</td><td><a href="/campanha/capitulo-4-pastoria-celestic">Cap. 4</a></td></tr>
+    <tr><td>5</td><td><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/relic-badge.png" alt="Relic Badge" width="24" height="24" style={{verticalAlign:"middle"}} /> Relic Badge</td><td>Maylene</td><td>Hearthome City</td><td>Fighting</td><td><a href="/campanha/capitulo-4-pastoria-celestic">Cap. 4</a></td></tr>
+    <tr><td>6</td><td><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/mine-badge.png" alt="Mine Badge" width="24" height="24" style={{verticalAlign:"middle"}} /> Mine Badge</td><td>Byron</td><td>Canalave City</td><td>Steel</td><td><a href="/campanha/capitulo-5-canalave-lagos">Cap. 5</a></td></tr>
+    <tr><td>7</td><td><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/icicle-badge.png" alt="Icicle Badge" width="24" height="24" style={{verticalAlign:"middle"}} /> Icicle Badge</td><td>Candice</td><td>Snowpoint City</td><td>Ice</td><td><a href="/campanha/capitulo-6-snowpoint-spear-pillar">Cap. 6</a></td></tr>
+    <tr><td>8</td><td><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/beacon-badge.png" alt="Beacon Badge" width="24" height="24" style={{verticalAlign:"middle"}} /> Beacon Badge</td><td>Volkner</td><td>Sunyshore City</td><td>Electric</td><td><a href="/campanha/capitulo-8-sunyshore-liga">Cap. 8</a></td></tr>
+  </tbody>
+</table>
+</div>
 
-<Check>
-  Novo no jogo? Comece pela página [Mecânicas & Iniciais](/mecanicas-e-iniciais) para escolher seu parceiro e montar uma equipe equilibrada antes de sair de Twinleaf Town.
-</Check>
+## Atalhos úteis
+
+<Columns cols={3}>
+  <Card title="Líderes de Ginásio" icon="dumbbell" href="/chefes/lideres-de-ginasio">
+    Times, níveis e counters.
+  </Card>
+  <Card title="Elite Four & Cynthia" icon="crown" href="/chefes/elite-four-e-cynthia">
+    Plano de batalha final.
+  </Card>
+  <Card title="TMs & HMs" icon="compact-disc" href="/referencia/tms-e-hms">
+    Onde pegar cada TM/HM.
+  </Card>
+  <Card title="Evoluções especiais" icon="dna" href="/referencia/evolucoes-especiais">
+    Pedras, amizade, trocas e locais.
+  </Card>
+  <Card title="Itens-chave" icon="sack-dollar" href="/referencia/itens-chave-e-dicas">
+    Exp. Share, Vs. Seeker e utilitários.
+  </Card>
+  <Card title="Lendários" icon="gem" href="/pos-jogo/pokemon-lendarios">
+    Onde e como capturar.
+  </Card>
+</Columns>
+
+## O que torna Platinum diferente de Diamond & Pearl
+
+- **História expandida:** a Team Galactic ganha mais destaque e o clímax acontece no *Distortion World*.
+- **Pokédex Regional ampliada:** 210 Pokémon na Sinnoh Dex, com mais opções de time desde cedo.
+- **Giratina Origin Forme:** forma exclusiva ligada à *Griseous Orb* e ao golpe *Shadow Force*.
+- **Mudanças de ritmo:** ordem de ginásios ajustada (Fantina é a 3ª) e melhorias de qualidade de vida.
+- **Pós-jogo reforçado:** *Battle Frontier*, *Stark Mountain* e mais atividades após o Hall of Fame.
+
+<Warning>
+  Este é um guia de fã para estudo/consulta. Pokémon e nomes relacionados são marcas da Nintendo/Game Freak/The Pokémon Company.
+</Warning>
